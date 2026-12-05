@@ -2,6 +2,12 @@
   <img src="docs/assets/hero.svg" alt="TinyChat-F427 — small model, hard limits; a from-scratch 1.206M-parameter Transformer for STM32F427-class constraints" width="100%">
 </p>
 
+<!-- project-brief -->
+**Embedded AI / constrained computing** · `Research prototype`
+
+PC reference experiments for microcontroller-class constraints; end-to-end MCU deployment pending.
+<!-- /project-brief -->
+
 <p align="center">
   <a href="#get-started">Get started</a> ·
   <a href="#architecture">Architecture</a> ·
